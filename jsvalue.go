@@ -1,9 +1,7 @@
-//go:build wasm
-
 package jsvalue
 
 import (
-	"syscall/js"
+	"webtyp.com/js"
 
 	"webtyp.com/fmt"
 	. "webtyp.com/model"

@@ -1,8 +1,11 @@
 module webtyp.com/jsvalue
 
-go 1.25.2
+go 1.26.8
 
 require (
 	webtyp.com/fmt v1.0.3
+	webtyp.com/js v0.1.14
 	webtyp.com/model v0.2.34
 )
+
+require webtyp.com/context v0.0.23 // indirect
